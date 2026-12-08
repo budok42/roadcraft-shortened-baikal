@@ -1,0 +1,33 @@
+[
+  {
+    "name": "default_other.pak",
+    "before": "492989dbf654698b13a42afe3be15b6ffbbcbf7bd9eb95305f05d77e47d72b90",
+    "after": "f1f0454859bec4a74c83ad6ae3225753866583ced3233914036c8e7a09969ece",
+    "changed": [
+      "ssl/autogen_designer_wizard/trucks/auto_baikal_65206_heavy_dumptruck_res/auto_baikal_65206_heavy_dumptruck_res.cls",
+      "ssl/autogen_designer_wizard/trucks/auto_baikal_65206_heavy_dumptruck_res/auto_baikal_65206_heavy_dumptruck_res_replicated.sso",
+      "ssl/autogen_designer_wizard/trucks/auto_baikal_65206_heavy_dumptruck_res/auto_wheel_baikal_65206_heavy_dumptruck_res_editablewheel.cls",
+      "ssl/autogen_designer_wizard/trucks/base/auto_base_baikal_65206_heavy_dumptruck_res/auto_base_baikal_65206_heavy_dumptruck_res.cls",
+      "ssl/autogen_designer_wizard/trucks/base/auto_base_baikal_65206_heavy_dumptruck_res/auto_wheel_base_baikal_65206_heavy_dumptruck_res_editablewheel.cls",
+      "ssl/autogen_designer_wizard/trucks/preview/auto_baikal_65206_heavy_dumptruck_res/auto_preview_baikal_65206_heavy_dumptruck_res.cls"
+    ]
+  },
+  {
+    "name": "default_tpl_3.pak",
+    "before": "72dcb94957ba2bbf51e48fad0d168c78e9317527271c9d74290cce6c3b789f7c",
+    "after": "1bc353f516260242cefe2ca2e9ed1dfb43df517cbbc81ac84293d4e7eaa37064",
+    "changed": [
+      "models/database/vehicles/heavy_dump_truck_res.tpl.asset/tpl/heavy_dump_truck_res.cdt",
+      "models/database/vehicles/heavy_dump_truck_res.tpl.asset/tpl/heavy_dump_truck_res.tpl",
+      "models/database/vehicles/heavy_dump_truck_res.tpl.asset/tpl/heavy_dump_truck_res.tpl_data"
+    ]
+  },
+  {
+    "name": "default_td.pak",
+    "before": "594b4efcbb41f6d8cee40d598530cf0767b5be9bba545a94b09f6f124deddc5b",
+    "after": "842d78943cc756960b83944e9caa4046d92b8ecfc6cf2d6a3592d3f6b58fee22",
+    "changed": [
+      "td/winch_trail_01.td"
+    ]
+  }
+]
